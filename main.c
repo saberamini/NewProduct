@@ -4,7 +4,7 @@
 
 int main (void)
 {
-    printf("Hello this is my first project in git");
+    printf("Hello this is my first sf project in git");
 
     return 0;
 }
